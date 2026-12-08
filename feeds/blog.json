@@ -6,6 +6,13 @@
   "items": [
     {
       "id": "",
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "title": "Using AI agents to test our bank's security ",
+      "summary": "In this blog, learn how Monzo uses AI agents to safely simulate attacks, how its testing platform works, how teams write their own tests, and how this approach applies beyond security.",
+      "date_published": "2026-12-07T00:00:00Z"
+    },
+    {
+      "id": "",
       "url": "https://monzo.com/blog/relationship-milestones",
       "title": "Relationship money milestones: nine insights into how UK couples manage their finances",
       "summary": "We surveyed 2,000 UK adults to find out how couples really manage money together, from opening a joint account to splitting household expenses.",
@@ -108,13 +115,6 @@
       "title": "Interviewing for Machine Learning at Monzo",
       "summary": "We want to be transparent about how we hire for Machine Learning roles at Monzo, so you know what's coming and why we've designed things the way we have.",
       "date_published": "2026-06-30T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/first-car-report",
-      "title": "First cars: the cost of getting behind the wheel in 2026",
-      "summary": "The average first car costs £4,867 - but that's just the start. Our report breaks down the full cost of getting on the road and how young drivers can start saving for it.",
-      "date_published": "2026-06-21T00:00:00Z"
     },
     {
       "id": "",
@@ -223,6 +223,13 @@
     },
     {
       "id": "",
+      "url": "https://monzo.com/blog/cost-to-run-a-marathon",
+      "title": "Running the numbers: how much does it cost to run a marathon?",
+      "summary": "We've ‘run' the numbers on marathon costs, from entry fees to training gear, revealing how much it really costs to run a marathon from start to finish.",
+      "date_published": "2026-03-25T00:00:00Z"
+    },
+    {
+      "id": "",
       "url": "https://monzo.com/blog/how-Monzo-Designers-are-shipping-safer-faster-product-improvements",
       "title": "How Monzo Designers are shipping safer, faster product improvements",
       "summary": "This blog covers how we're closing the gap between design intent and what gets shipped. Focusing on details like copy, UI consistency, and edge cases shape which can impact how reliable and trustworthy a product feels.",
@@ -314,6 +321,13 @@
     },
     {
       "id": "",
+      "url": "https://monzo.com/blog/current-account-guides/how-much-can-you-withdraw-from-an-atm",
+      "title": "How much can you withdraw from an ATM?",
+      "summary": "The daily amount that you can withdraw from an ATM depends on what bank you're with and the type of account you have.",
+      "date_published": "2025-11-13T00:00:00Z"
+    },
+    {
+      "id": "",
       "url": "https://monzo.com/blog/building-the-1p-saving-challenge",
       "title": "Building the 1p Saving Challenge",
       "summary": "This blog shares the process behind how we created the 1p Saving Challenge, our incremental saving challenge that has been hugely successful with customers.",
@@ -332,13 +346,6 @@
       "title": "Pet-nup before you break-up: the hidden costs of sharing a pet with a partner",
       "summary": "Do you really need a pet-nup? Discover the hidden costs of sharing a pet with a partner, including the price of a break-up and the pitfalls of splitting expenses.",
       "date_published": "2025-10-28T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/our-growth-forecasting-journey-from-launch-to-impact",
-      "title": "Our Growth forecasting journey: from launch to impact",
-      "summary": "This blog talks about how we forecast customer growth at Monzo, and how we use the tool Prophet, which accounts for seasonality, marketing spend, and one-off campaigns to produce accurate, interpretable forecasts, to support our various functions.",
-      "date_published": "2025-10-22T00:00:00Z"
     },
     {
       "id": "",
@@ -444,6 +451,13 @@
       "title": "We've updated our engineering principles",
       "summary": "At Monzo, we have a set of engineering principles which encapsulate what we value as an engineering organisation. We first wrote our engineering principles in 2018, and recently invested in updating them to better reflect where we are now",
       "date_published": "2025-03-28T00:00:00Z"
+    },
+    {
+      "id": "",
+      "url": "https://monzo.com/blog/monzo-for-under-16s-the-future-of-bank-accounts-for-kids",
+      "title": "Monzo for Under 16s: the future of bank accounts for kids, with controls",
+      "summary": "Looking for a kids' bank account? Find the right fit for your family.",
+      "date_published": "2025-03-09T00:00:00Z"
     },
     {
       "id": "",
@@ -1840,13 +1854,6 @@
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2022/04/12/how-anyone-at-monzo-can-test",
-      "title": "How everyone at Monzo gets involved with testing",
-      "summary": "Everyone at Monzo gets involved in testing new features and versions of the app before we release them. In this post Sarah, part of our Quality Assurance team, explains the different types of tests we use and how we run them.",
-      "date_published": "2022-04-11T00:00:00Z"
-    },
-    {
-      "id": "",
       "url": "https://monzo.com/blog/2022/04/04/my-first-3-months-at-monzo-as-an-engineering-manager",
       "title": "My first 3 months at Monzo as an engineering manager",
       "summary": "Jarryd joined Monzo as an engineering manager a few months ago. In this post he shares his journey to Monzo and how he found his feet in his new role.",
@@ -1928,6 +1935,13 @@
       "title": "Processing payments safely at scale",
       "summary": "We ship changes many times a day while making sure that payments are processed as expected. This blog post explores how we do this and focuses on two ideas that could be useful outside of the world of payment processing.",
       "date_published": "2022-02-08T00:00:00Z"
+    },
+    {
+      "id": "",
+      "url": "https://monzo.com/blog/2022/02/04/how-we-validated-our-handling-time-data",
+      "title": "How we validated our handling time data",
+      "summary": "We make lots of decisions based on data from customer support. We need to make sure we can trust this data. In this post, Niamh explains how her team validated the data.",
+      "date_published": "2022-02-04T00:00:00Z"
     },
     {
       "id": "",
@@ -3741,13 +3755,6 @@
       "title": "How to save money on food",
       "summary": "Saving money and reducing costs can be tough, especially when it comes to cutting down on the essentials. And there's nothing more essential than food. ",
       "date_published": "2019-10-09T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2019/10/05/savings-account",
-      "title": "How does a savings account work?",
-      "summary": "A savings account is a place to keep money so that it earns interest. Here's a brief guide on how savings accounts work!",
-      "date_published": "2019-10-04T00:00:00Z"
     },
     {
       "id": "",

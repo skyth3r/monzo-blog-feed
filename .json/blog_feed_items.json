@@ -1,5 +1,14 @@
 [
   {
+    "PubDate": "2026-12-07T00:00:00Z",
+    "Description": "In this blog, learn how Monzo uses AI agents to safely simulate attacks, how its testing platform works, how teams write their own tests, and how this approach applies beyond security.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Using AI agents to test our bank's security ",
+    "Link": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security"
+  },
+  {
     "PubDate": "2026-11-30T00:00:00Z",
     "Description": "We surveyed 2,000 UK adults to find out how couples really manage money together, from opening a joint account to splitting household expenses.",
     "Tags": [
@@ -135,15 +144,6 @@
     ],
     "Title": "Interviewing for Machine Learning at Monzo",
     "Link": "https://monzo.com/blog/interviewing-for-machine-learning-at-monzo"
-  },
-  {
-    "PubDate": "2026-06-21T00:00:00Z",
-    "Description": "The average first car costs £4,867 - but that's just the start. Our report breaks down the full cost of getting on the road and how young drivers can start saving for it.",
-    "Tags": [
-      "Research"
-    ],
-    "Title": "First cars: the cost of getting behind the wheel in 2026",
-    "Link": "https://monzo.com/blog/first-car-report"
   },
   {
     "PubDate": "2026-06-09T00:00:00Z",
@@ -286,6 +286,15 @@
     "Link": "https://monzo.com/blog/cost-to-run-a-marathon"
   },
   {
+    "PubDate": "2026-03-25T00:00:00Z",
+    "Description": "We've ‘run' the numbers on marathon costs, from entry fees to training gear, revealing how much it really costs to run a marathon from start to finish.",
+    "Tags": [
+      "Research"
+    ],
+    "Title": "Running the numbers: how much does it cost to run a marathon?",
+    "Link": "https://monzo.com/blog/cost-to-run-a-marathon"
+  },
+  {
     "PubDate": "2026-03-20T00:00:00Z",
     "Description": "This blog covers how we're closing the gap between design intent and what gets shipped. Focusing on details like copy, UI consistency, and edge cases shape which can impact how reliable and trustworthy a product feels.",
     "Tags": [
@@ -404,6 +413,16 @@
     "Link": "https://monzo.com/blog/current-account-guides/how-much-can-you-withdraw-from-an-atm"
   },
   {
+    "PubDate": "2025-11-13T00:00:00Z",
+    "Description": "The daily amount that you can withdraw from an ATM depends on what bank you're with and the type of account you have.",
+    "Tags": [
+      "How Money Works",
+      "Current Account Guides"
+    ],
+    "Title": "How much can you withdraw from an ATM?",
+    "Link": "https://monzo.com/blog/current-account-guides/how-much-can-you-withdraw-from-an-atm"
+  },
+  {
     "PubDate": "2025-11-12T00:00:00Z",
     "Description": "This blog shares the process behind how we created the 1p Saving Challenge, our incremental saving challenge that has been hugely successful with customers.",
     "Tags": [
@@ -429,15 +448,6 @@
     ],
     "Title": "Pet-nup before you break-up: the hidden costs of sharing a pet with a partner",
     "Link": "https://monzo.com/blog/hidden-costs-of-shared-pet-ownership"
-  },
-  {
-    "PubDate": "2025-10-22T00:00:00Z",
-    "Description": "This blog talks about how we forecast customer growth at Monzo, and how we use the tool Prophet, which accounts for seasonality, marketing spend, and one-off campaigns to produce accurate, interpretable forecasts, to support our various functions.",
-    "Tags": [
-      "Technology"
-    ],
-    "Title": "Our Growth forecasting journey: from launch to impact",
-    "Link": "https://monzo.com/blog/our-growth-forecasting-journey-from-launch-to-impact"
   },
   {
     "PubDate": "2025-09-18T00:00:00Z",
@@ -573,6 +583,15 @@
     ],
     "Title": "We've updated our engineering principles",
     "Link": "https://monzo.com/blog/we-have-updated-our-engineering-principles"
+  },
+  {
+    "PubDate": "2025-03-09T00:00:00Z",
+    "Description": "Looking for a kids' bank account? Find the right fit for your family.",
+    "Tags": [
+      "Monzo for Under 16s"
+    ],
+    "Title": "Monzo for Under 16s: the future of bank accounts for kids, with controls",
+    "Link": "https://monzo.com/blog/monzo-for-under-16s-the-future-of-bank-accounts-for-kids"
   },
   {
     "PubDate": "2025-03-09T00:00:00Z",
@@ -2395,15 +2414,6 @@
     "Link": "https://monzo.com/blog/2022/04/20/how-our-android-engineers-automated-the-removal-of-kotlin-synthetics"
   },
   {
-    "PubDate": "2022-04-11T00:00:00Z",
-    "Description": "Everyone at Monzo gets involved in testing new features and versions of the app before we release them. In this post Sarah, part of our Quality Assurance team, explains the different types of tests we use and how we run them.",
-    "Tags": [
-      "Technology"
-    ],
-    "Title": "How everyone at Monzo gets involved with testing",
-    "Link": "https://monzo.com/blog/2022/04/12/how-anyone-at-monzo-can-test"
-  },
-  {
     "PubDate": "2022-04-03T00:00:00Z",
     "Description": "Jarryd joined Monzo as an engineering manager a few months ago. In this post he shares his journey to Monzo and how he found his feet in his new role.",
     "Tags": [
@@ -2513,6 +2523,16 @@
     ],
     "Title": "Processing payments safely at scale",
     "Link": "https://monzo.com/blog/2022/02/08/processing-payments-safely-at-scale"
+  },
+  {
+    "PubDate": "2022-02-04T00:00:00Z",
+    "Description": "We make lots of decisions based on data from customer support. We need to make sure we can trust this data. In this post, Niamh explains how her team validated the data.",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "How we validated our handling time data",
+    "Link": "https://monzo.com/blog/2022/02/04/how-we-validated-our-handling-time-data"
   },
   {
     "PubDate": "2022-02-04T00:00:00Z",
@@ -4958,16 +4978,6 @@
     ],
     "Title": "How to save money on food",
     "Link": "https://monzo.com/blog/2019/10/09/how-to-save-money-on-food"
-  },
-  {
-    "PubDate": "2019-10-04T00:00:00Z",
-    "Description": "A savings account is a place to keep money so that it earns interest. Here's a brief guide on how savings accounts work!",
-    "Tags": [
-      "How Money Works",
-      "Savings Account Guides"
-    ],
-    "Title": "How does a savings account work?",
-    "Link": "https://monzo.com/blog/2019/10/05/savings-account"
   },
   {
     "PubDate": "2019-10-02T00:00:00Z",
