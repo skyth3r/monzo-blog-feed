@@ -223,6 +223,15 @@
     "Link": "https://monzo.com/blog/building-the-1p-saving-challenge"
   },
   {
+    "PubDate": "2025-10-22T00:00:00Z",
+    "Description": "This blog talks about how we forecast customer growth at Monzo, and how we use the tool Prophet, which accounts for seasonality, marketing spend, and one-off campaigns to produce accurate, interpretable forecasts, to support our various functions.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Our Growth forecasting journey: from launch to impact",
+    "Link": "https://monzo.com/blog/our-growth-forecasting-journey-from-launch-to-impact"
+  },
+  {
     "PubDate": "2025-09-18T00:00:00Z",
     "Description": "A comprehensive guide for Engineering Managers. It outlines expectations on impact, technical strategy, and team building and how we enable our EMs to drive their areas with strong support from their manager at Monzo.",
     "Tags": [
@@ -902,6 +911,15 @@
     "Link": "https://monzo.com/blog/2022/04/20/how-our-android-engineers-automated-the-removal-of-kotlin-synthetics"
   },
   {
+    "PubDate": "2022-04-11T00:00:00Z",
+    "Description": "Everyone at Monzo gets involved in testing new features and versions of the app before we release them. In this post Sarah, part of our Quality Assurance team, explains the different types of tests we use and how we run them.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How everyone at Monzo gets involved with testing",
+    "Link": "https://monzo.com/blog/2022/04/12/how-anyone-at-monzo-can-test"
+  },
+  {
     "PubDate": "2022-04-03T00:00:00Z",
     "Description": "Jarryd joined Monzo as an engineering manager a few months ago. In this post he shares his journey to Monzo and how he found his feet in his new role.",
     "Tags": [
@@ -966,16 +984,6 @@
     ],
     "Title": "Processing payments safely at scale",
     "Link": "https://monzo.com/blog/2022/02/08/processing-payments-safely-at-scale"
-  },
-  {
-    "PubDate": "2022-02-04T00:00:00Z",
-    "Description": "We make lots of decisions based on data from customer support. We need to make sure we can trust this data. In this post, Niamh explains how her team validated the data.",
-    "Tags": [
-      "Data",
-      "Technology"
-    ],
-    "Title": "How we validated our handling time data",
-    "Link": "https://monzo.com/blog/2022/02/04/how-we-validated-our-handling-time-data"
   },
   {
     "PubDate": "2022-02-04T00:00:00Z",
