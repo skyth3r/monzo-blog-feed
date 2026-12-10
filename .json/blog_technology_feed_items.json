@@ -3,7 +3,8 @@
     "PubDate": "2026-12-07T00:00:00Z",
     "Description": "In this blog, learn how Monzo uses AI agents to safely simulate attacks, how its testing platform works, how teams write their own tests, and how this approach applies beyond security.",
     "Tags": [
-      "Technology"
+      "Technology",
+      "Security"
     ],
     "Title": "Using AI agents to test our bank's security ",
     "Link": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security"
