@@ -1234,33 +1234,6 @@
     "Link": "https://monzo.com/blog/2019/02/11/building-monzo-chat-on-android/"
   },
   {
-    "PubDate": "2019-01-16T00:00:00Z",
-    "Description": "We prepared our systems for crowdfunding by shedding load, and built tools to help us monitor on the day.",
-    "Tags": [
-      "Technology"
-    ],
-    "Title": "How we prepared our systems for our £20 million crowdfunding round",
-    "Link": "https://monzo.com/blog/2019/01/16/crowdfunding-technology-systems"
-  },
-  {
-    "PubDate": "2019-01-15T00:00:00Z",
-    "Description": "More than 9,000 people opened their apps to invest in the first five minutes of crowdfunding. To make sure we were ready, we ran tests to simulate the extra load and upgraded our platform to cope with it.",
-    "Tags": [
-      "Technology"
-    ],
-    "Title": "How we load tested our bank before our £20 million crowdfunding round",
-    "Link": "https://monzo.com/blog/2019/01/15/crowdfunding-technology-testing"
-  },
-  {
-    "PubDate": "2019-01-14T00:00:00Z",
-    "Description": "We architected and built a scalable backend to support 36,000 investments.",
-    "Tags": [
-      "Technology"
-    ],
-    "Title": "How we built a backend for our £20 million crowdfunding round",
-    "Link": "https://monzo.com/blog/2019/01/14/crowdfunding-technology-backend-architecture"
-  },
-  {
     "PubDate": "2018-12-04T00:00:00Z",
     "Description": "We held an internal hackathon to improve some of the oldest code in the bank! Here's why that's good for our engineers and our customers.",
     "Tags": [

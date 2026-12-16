@@ -4808,38 +4808,10 @@
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2019/01/16/crowdfunding-technology-systems",
-      "title": "How we prepared our systems for our £20 million crowdfunding round",
-      "summary": "We prepared our systems for crowdfunding by shedding load, and built tools to help us monitor on the day.",
-      "date_published": "2019-01-16T00:00:00Z"
-    },
-    {
-      "id": "",
       "url": "https://monzo.com/blog/2019/01/16/monzo-plan-ahead",
       "title": "How Monzo helps you plan ahead",
       "summary": "You can now see all your upcoming payments in Monzo. Here's how you can always stay one step ahead of your finances.",
       "date_published": "2019-01-16T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2019/01/15/crowdfunding-technology-testing",
-      "title": "How we load tested our bank before our £20 million crowdfunding round",
-      "summary": "More than 9,000 people opened their apps to invest in the first five minutes of crowdfunding. To make sure we were ready, we ran tests to simulate the extra load and upgraded our platform to cope with it.",
-      "date_published": "2019-01-15T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2019/01/14/crowdfunding-technology-backend-architecture",
-      "title": "How we built a backend for our £20 million crowdfunding round",
-      "summary": "We architected and built a scalable backend to support 36,000 investments.",
-      "date_published": "2019-01-14T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2019/01/09/january-monthly-update",
-      "title": "Monzo Monthly Update: January",
-      "summary": "From improving Pots (even more) to an easier way of tracking what you're owed through Shared Tabs, we take a look at the progress we made in December, and give you a sneak peek of what's in store for January and beyond.",
-      "date_published": "2019-01-09T00:00:00Z"
     },
     {
       "id": "",
@@ -4853,13 +4825,6 @@
       "url": "https://monzo.com/blog/2018/12/20/how-to-get-therapy",
       "title": "How to make therapy affordable",
       "summary": "Getting help with your mental health doesn't have to be a luxury with these more affordable options.",
-      "date_published": "2018-12-20T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2018/12/20/self-care-mental-health",
-      "title": "How to look after your mental health for free",
-      "summary": "The wellness industry is worth millions. But you don't have to spend a fortune to invest in self-care. Here's how you can look after your mental health for free.",
       "date_published": "2018-12-20T00:00:00Z"
     },
     {
