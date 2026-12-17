@@ -944,6 +944,27 @@
     },
     {
       "id": "",
+      "url": "https://monzo.com/blog/2019/01/16/crowdfunding-technology-systems",
+      "title": "How we prepared our systems for our £20 million crowdfunding round",
+      "summary": "We prepared our systems for crowdfunding by shedding load, and built tools to help us monitor on the day.",
+      "date_published": "2019-01-16T00:00:00Z"
+    },
+    {
+      "id": "",
+      "url": "https://monzo.com/blog/2019/01/15/crowdfunding-technology-testing",
+      "title": "How we load tested our bank before our £20 million crowdfunding round",
+      "summary": "More than 9,000 people opened their apps to invest in the first five minutes of crowdfunding. To make sure we were ready, we ran tests to simulate the extra load and upgraded our platform to cope with it.",
+      "date_published": "2019-01-15T00:00:00Z"
+    },
+    {
+      "id": "",
+      "url": "https://monzo.com/blog/2019/01/14/crowdfunding-technology-backend-architecture",
+      "title": "How we built a backend for our £20 million crowdfunding round",
+      "summary": "We architected and built a scalable backend to support 36,000 investments.",
+      "date_published": "2019-01-14T00:00:00Z"
+    },
+    {
+      "id": "",
       "url": "https://monzo.com/blog/2018/11/29/refactoring-old-code",
       "title": "The Refactathon: Cleaning up old code",
       "summary": "We held an internal hackathon to improve some of the oldest code in the bank! Here's why that's good for our engineers and our customers.",

@@ -4536,16 +4536,6 @@
     "Link": "https://monzo.com/blog/2019/04/17/how-to-get-a-mortgage"
   },
   {
-    "PubDate": "2019-11-27T00:00:00Z",
-    "Description": "With a regular savings account you commit to paying a set amount every month whilst getting a higher interest rate than you'd get with a current account.",
-    "Tags": [
-      "How Money Works",
-      "Savings Account Guides"
-    ],
-    "Title": "What is a regular savings account?",
-    "Link": "https://monzo.com/blog/2019/08/07/what-is-a-regular-savings-account"
-  },
-  {
     "PubDate": "2019-11-25T00:00:00Z",
     "Description": "Credit cards can be useful for borrowing small amounts for a short time. But do you really need one?",
     "Tags": [
@@ -6341,12 +6331,48 @@
   },
   {
     "PubDate": "2019-01-16T00:00:00Z",
+    "Description": "We prepared our systems for crowdfunding by shedding load, and built tools to help us monitor on the day.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we prepared our systems for our £20 million crowdfunding round",
+    "Link": "https://monzo.com/blog/2019/01/16/crowdfunding-technology-systems"
+  },
+  {
+    "PubDate": "2019-01-16T00:00:00Z",
     "Description": "You can now see all your upcoming payments in Monzo. Here's how you can always stay one step ahead of your finances.",
     "Tags": [
       "Monzo 101"
     ],
     "Title": "How Monzo helps you plan ahead",
     "Link": "https://monzo.com/blog/2019/01/16/monzo-plan-ahead"
+  },
+  {
+    "PubDate": "2019-01-15T00:00:00Z",
+    "Description": "More than 9,000 people opened their apps to invest in the first five minutes of crowdfunding. To make sure we were ready, we ran tests to simulate the extra load and upgraded our platform to cope with it.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we load tested our bank before our £20 million crowdfunding round",
+    "Link": "https://monzo.com/blog/2019/01/15/crowdfunding-technology-testing"
+  },
+  {
+    "PubDate": "2019-01-14T00:00:00Z",
+    "Description": "We architected and built a scalable backend to support 36,000 investments.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we built a backend for our £20 million crowdfunding round",
+    "Link": "https://monzo.com/blog/2019/01/14/crowdfunding-technology-backend-architecture"
+  },
+  {
+    "PubDate": "2019-01-09T00:00:00Z",
+    "Description": "From improving Pots (even more) to an easier way of tracking what you're owed through Shared Tabs, we take a look at the progress we made in December, and give you a sneak peek of what's in store for January and beyond.",
+    "Tags": [
+      "Quarterly Updates"
+    ],
+    "Title": "Monzo Monthly Update: January",
+    "Link": "https://monzo.com/blog/2019/01/09/january-monthly-update"
   },
   {
     "PubDate": "2018-12-21T00:00:00Z",
@@ -6365,6 +6391,15 @@
     ],
     "Title": "How to make therapy affordable",
     "Link": "https://monzo.com/blog/2018/12/20/how-to-get-therapy"
+  },
+  {
+    "PubDate": "2018-12-20T00:00:00Z",
+    "Description": "The wellness industry is worth millions. But you don't have to spend a fortune to invest in self-care. Here's how you can look after your mental health for free.",
+    "Tags": [
+      "How Money Works"
+    ],
+    "Title": "How to look after your mental health for free",
+    "Link": "https://monzo.com/blog/2018/12/20/self-care-mental-health"
   },
   {
     "PubDate": "2018-12-18T00:00:00Z",
