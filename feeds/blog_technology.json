@@ -671,13 +671,6 @@
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2022/05/18/joining-monzo-as-a-data-scientist",
-      "title": "Joining Monzo as a Data Scientist",
-      "summary": "Izak joined Monzo as a data scientist in February. In this post, he shares his journey to Monzo and his early experience in the data discipline, with our data stack, and in the team looking after our Customer Operations.",
-      "date_published": "2022-05-17T00:00:00Z"
-    },
-    {
-      "id": "",
       "url": "https://monzo.com/blog/2022/05/16/how-we-deploy-to-production-over-100-times-a-day",
       "title": "How we deploy to production over 100 times a day",
       "summary": "Our success relies on us rapidly shipping new features. To achieve this rapid release cadence, we've optimised our engineering culture, tooling, and architecture to go from idea to production as frictionless as possible, without sacrificing safety.",

@@ -875,16 +875,6 @@
     "Link": "https://monzo.com/blog/2022/05/26/humans-who-can-rpc-securing-staff-access-to-microservices"
   },
   {
-    "PubDate": "2022-05-17T00:00:00Z",
-    "Description": "Izak joined Monzo as a data scientist in February. In this post, he shares his journey to Monzo and his early experience in the data discipline, with our data stack, and in the team looking after our Customer Operations.",
-    "Tags": [
-      "Data",
-      "Technology"
-    ],
-    "Title": "Joining Monzo as a Data Scientist",
-    "Link": "https://monzo.com/blog/2022/05/18/joining-monzo-as-a-data-scientist"
-  },
-  {
     "PubDate": "2022-05-15T00:00:00Z",
     "Description": "Our success relies on us rapidly shipping new features. To achieve this rapid release cadence, we've optimised our engineering culture, tooling, and architecture to go from idea to production as frictionless as possible, without sacrificing safety.",
     "Tags": [

@@ -1791,13 +1791,6 @@
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2022/05/18/joining-monzo-as-a-data-scientist",
-      "title": "Joining Monzo as a Data Scientist",
-      "summary": "Izak joined Monzo as a data scientist in February. In this post, he shares his journey to Monzo and his early experience in the data discipline, with our data stack, and in the team looking after our Customer Operations.",
-      "date_published": "2022-05-17T00:00:00Z"
-    },
-    {
-      "id": "",
       "url": "https://monzo.com/blog/2022/05/16/how-we-deploy-to-production-over-100-times-a-day",
       "title": "How we deploy to production over 100 times a day",
       "summary": "Our success relies on us rapidly shipping new features. To achieve this rapid release cadence, we've optimised our engineering culture, tooling, and architecture to go from idea to production as frictionless as possible, without sacrificing safety.",
@@ -3426,6 +3419,13 @@
       "title": "How to get a mortgage",
       "summary": "Planning on buying a house? Learn how to find and apply for a mortgage - and boost your chances of getting accepted.",
       "date_published": "2019-11-28T00:00:00Z"
+    },
+    {
+      "id": "",
+      "url": "https://monzo.com/blog/2019/08/07/what-is-a-regular-savings-account",
+      "title": "What is a regular savings account?",
+      "summary": "With a regular savings account you commit to paying a set amount every month whilst getting a higher interest rate than you'd get with a current account.",
+      "date_published": "2019-11-27T00:00:00Z"
     },
     {
       "id": "",
@@ -5704,16 +5704,16 @@
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2018/05/18/mindfulness-and-wellbeing",
-      "title": "Supporting Mindfulness and Wellbeing at Monzo",
-      "summary": "Beth from our People team explains what we're doing at Monzo to help make sure our minds stay healthy.",
+      "url": "https://monzo.com/blog/2017/01/24/100000th-user",
+      "title": "100,000 Users!",
+      "summary": "Head of Financial Difficulties Stuart explains why it can be useful to tell us if you're struggling with mental health problems, and what we can do to help.",
       "date_published": "2018-05-18T00:00:00Z"
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2018/05/18/voluntary-disclosure",
-      "title": "Disclosing mental health to your bank",
-      "summary": "Head of Financial Difficulties Stuart explains why it can be useful to tell us if you're struggling with mental health problems, and what we can do to help.",
+      "url": "https://monzo.com/blog/2018/05/18/mindfulness-and-wellbeing",
+      "title": "Supporting Mindfulness and Wellbeing at Monzo",
+      "summary": "Beth from our People team explains what we're doing at Monzo to help make sure our minds stay healthy.",
       "date_published": "2018-05-18T00:00:00Z"
     },
     {
@@ -6194,20 +6194,6 @@
     },
     {
       "id": "",
-      "url": "https://monzo.com/blog/2017/02/09/customer-support-quotables-short",
-      "title": "Can You Marry An App? Customer Support Quotables",
-      "summary": "A selection of our favourite customer support related interactions and responses…",
-      "date_published": "2017-02-09T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2017/02/09/launching-settings-android",
-      "title": "Launching Settings on Android!",
-      "summary": "Version 1.4 of the Android app is now live",
-      "date_published": "2017-02-09T00:00:00Z"
-    },
-    {
-      "id": "",
       "url": "https://monzo.com/blog/2017/02/08/meet-irina",
       "title": "Meet Irina: Internal Product Engineer",
       "summary": "It's like playing with LEGO all day!",
@@ -6240,13 +6226,6 @@
       "title": "Introducing Our New Community Page",
       "summary": "Our new home for all things Community at Monzo!",
       "date_published": "2017-01-26T00:00:00Z"
-    },
-    {
-      "id": "",
-      "url": "https://monzo.com/blog/2017/01/24/100000th-user",
-      "title": "100,000 Users!",
-      "summary": "This year has been pretty exciting so far and today is no exception. We're proud to announce we've just reached 100,000 users!",
-      "date_published": "2017-01-24T00:00:00Z"
     },
     {
       "id": "",
