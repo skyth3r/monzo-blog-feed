@@ -2330,6 +2330,16 @@
     "Link": "https://monzo.com/blog/2022/05/24/pellets-not-cannonballs-how-we-experiment-at-monzo"
   },
   {
+    "PubDate": "2022-05-17T00:00:00Z",
+    "Description": "Izak joined Monzo as a data scientist in February. In this post, he shares his journey to Monzo and his early experience in the data discipline, with our data stack, and in the team looking after our Customer Operations.",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "Joining Monzo as a Data Scientist",
+    "Link": "https://monzo.com/blog/2022/05/18/joining-monzo-as-a-data-scientist"
+  },
+  {
     "PubDate": "2022-05-15T00:00:00Z",
     "Description": "Our success relies on us rapidly shipping new features. To achieve this rapid release cadence, we've optimised our engineering culture, tooling, and architecture to go from idea to production as frictionless as possible, without sacrificing safety.",
     "Tags": [
@@ -7497,21 +7507,21 @@
   },
   {
     "PubDate": "2018-05-18T00:00:00Z",
-    "Description": "Head of Financial Difficulties Stuart explains why it can be useful to tell us if you're struggling with mental health problems, and what we can do to help.",
-    "Tags": [
-      "Mental Health"
-    ],
-    "Title": "100,000 Users!",
-    "Link": "https://monzo.com/blog/2017/01/24/100000th-user"
-  },
-  {
-    "PubDate": "2018-05-18T00:00:00Z",
     "Description": "Beth from our People team explains what we're doing at Monzo to help make sure our minds stay healthy.",
     "Tags": [
       "Mental Health"
     ],
     "Title": "Supporting Mindfulness and Wellbeing at Monzo",
     "Link": "https://monzo.com/blog/2018/05/18/mindfulness-and-wellbeing"
+  },
+  {
+    "PubDate": "2018-05-18T00:00:00Z",
+    "Description": "Head of Financial Difficulties Stuart explains why it can be useful to tell us if you're struggling with mental health problems, and what we can do to help.",
+    "Tags": [
+      "Mental Health"
+    ],
+    "Title": "Disclosing mental health to your bank",
+    "Link": "https://monzo.com/blog/2018/05/18/voluntary-disclosure"
   },
   {
     "PubDate": "2018-05-17T00:00:00Z",
@@ -8128,6 +8138,24 @@
     "Link": "https://monzo.com/blog/2017/02/13/5-features-your-mobile-bank-account-should-have-by-now"
   },
   {
+    "PubDate": "2017-02-09T00:00:00Z",
+    "Description": "A selection of our favourite customer support related interactions and responses…",
+    "Tags": [
+      "Community"
+    ],
+    "Title": "Can You Marry An App? Customer Support Quotables",
+    "Link": "https://monzo.com/blog/2017/02/09/customer-support-quotables-short"
+  },
+  {
+    "PubDate": "2017-02-09T00:00:00Z",
+    "Description": "Version 1.4 of the Android app is now live",
+    "Tags": [
+      "Product Updates"
+    ],
+    "Title": "Launching Settings on Android!",
+    "Link": "https://monzo.com/blog/2017/02/09/launching-settings-android"
+  },
+  {
     "PubDate": "2017-02-08T00:00:00Z",
     "Description": "It's like playing with LEGO all day!",
     "Tags": [
@@ -8171,6 +8199,15 @@
     ],
     "Title": "Introducing Our New Community Page",
     "Link": "https://monzo.com/blog/2017/01/26/our-new-community-page"
+  },
+  {
+    "PubDate": "2017-01-24T00:00:00Z",
+    "Description": "This year has been pretty exciting so far and today is no exception. We're proud to announce we've just reached 100,000 users!",
+    "Tags": [
+      "Community"
+    ],
+    "Title": "100,000 Users!",
+    "Link": "https://monzo.com/blog/2017/01/24/100000th-user"
   },
   {
     "PubDate": "2017-01-16T00:00:00Z",
