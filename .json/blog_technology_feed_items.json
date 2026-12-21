@@ -66,6 +66,101 @@
     "Link": "https://monzo.com/blog/interviewing-for-machine-learning-at-monzo"
   },
   {
+    "PubDate": "2026-06-04T00:00:00Z",
+    "Description": "This post explains how we engineered our LLM-based agent, built rigorous evaluation systems for safe improvement, and are shifting from simply answering questions to automating complex, end-to-end operational workflows.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Engineering the Future of Customer Operations: The Monzo Ops Agent",
+    "Link": "https://monzo.com/blog/engineering-the-future-of-customer-operations-the-monzo-ops-agent"
+  },
+  {
+    "PubDate": "2026-06-03T00:00:00Z",
+    "Description": "This blog outlines Monzo's Homeownership strategy. Facing stalled growth, we paused engineering for 2 months for user research. We found users want an integrated in-app mortgage journey, sparking a new product vision.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Slowing down to speed up: how a 2 month engineering pause rebooted our mortgage strategy",
+    "Link": "https://monzo.com/blog/slowing-down-to-speed-up-how-a-2-month-engineering-pause-rebooted-our-mortgage-strategy"
+  },
+  {
+    "PubDate": "2026-05-27T00:00:00Z",
+    "Description": "We share our journey of fixing a major workflow bottleneck for our marketing teams by trading one-off static layouts for a library of plug-and-play modular templates.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Reimagining monzo.com: Building a modular high-fidelity web design system that scales",
+    "Link": "https://monzo.com/blog/reimagining-monzo-com-building-a-modular-high-fidelity-web-design-system-that-scales"
+  },
+  {
+    "PubDate": "2026-05-25T00:00:00Z",
+    "Description": "This guide is here to help you understand what to expect and how to approach the Analytics Engineering (AE) interview process at Monzo—so you can feel prepared, confident, and able to show your best work",
+    "Tags": [
+      "Technology",
+      "Data"
+    ],
+    "Title": "Interviewing for Analytics Engineering at Monzo",
+    "Link": "https://monzo.com/blog/interviewing-for-analytics-engineering-at-monzo"
+  },
+  {
+    "PubDate": "2026-05-13T00:00:00Z",
+    "Description": "At Monzo, Platform Engineering looks a little different. We design APIs and write services that provide functionality in the platform for others to leverage. We think about reliability, ownership and testing in the same way that product teams do",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "The Engineering Behind the Platform",
+    "Link": "https://monzo.com/blog/the-engineering-behind-the-platform"
+  },
+  {
+    "PubDate": "2026-05-12T00:00:00Z",
+    "Description": "This guide is designed to give you a high-level overview of what to expect when interviewing for leadership roles across data disciplines at Monzo",
+    "Tags": [
+      "Technology",
+      "Data"
+    ],
+    "Title": "Interviewing for Data Leadership Roles at Monzo",
+    "Link": "https://monzo.com/blog/interviewing-for-data-leadership-roles-at-monzo"
+  },
+  {
+    "PubDate": "2026-05-08T00:00:00Z",
+    "Description": "This blog talks through a transition from a traditional SAS-based banking background to Monzo, detailing how new skills were developed, and the type of projects worked on during the first 12 months in the Credit Strategy team.",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "Transitioning into Credit Strategy the Monzo Way",
+    "Link": "https://monzo.com/blog/transitioning-into-credit-strategy-the-monzo-way"
+  },
+  {
+    "PubDate": "2026-05-03T00:00:00Z",
+    "Description": "Customer service often involves helping people with banking queries. We built an AI system to automatically identify customers going through challenging moments and get them dedicated safeguarding",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Accelerating Safeguarding Support for our Most Vulnerable Customers with Machine Learning",
+    "Link": "https://monzo.com/blog/accelerating-safeguarding-support-for-our-most-vulnerable-customers-with-machine-learning"
+  },
+  {
+    "PubDate": "2026-04-27T00:00:00Z",
+    "Description": "Dive deep into the process we use when we hire Data Scientists at Monzo",
+    "Tags": [
+      "Technology",
+      "Data"
+    ],
+    "Title": "Interviewing for Data Science at Monzo",
+    "Link": "https://monzo.com/blog/interviewing-for-data-science-at-monzo"
+  },
+  {
+    "PubDate": "2026-04-22T00:00:00Z",
+    "Description": "At Monzo, over 100 independent, empowered teams contribute to our data warehouse of 12,000+ dbt models. The health of data is owned across all these teams. How do we make sure the outputs are still performant, consistent, and high quality?",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "A “meshy” approach to Data: Enabling 100+ teams to build Data Models",
+    "Link": "https://monzo.com/blog/a-meshy-approach-to-data"
+  },
+  {
     "PubDate": "2026-03-20T00:00:00Z",
     "Description": "This blog covers how we're closing the gap between design intent and what gets shipped. Focusing on details like copy, UI consistency, and edge cases shape which can impact how reliable and trustworthy a product feels.",
     "Tags": [
@@ -512,6 +607,34 @@
     "Link": "https://monzo.com/blog/2023/11/24/a-day-in-the-life-of-a-technical-programme-manager-at-monzo"
   },
   {
+    "PubDate": "2023-10-12T00:00:00Z",
+    "Description": "This blog explores how we've made our platform more resilient to spikes in app opens. We can now reduce load on our platform before we get overwhelmed so you can still access and use critical parts of the app, and your card continues to work.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Protecting our platform from spikes in usage by reducing load from the Monzo app",
+    "Link": "https://monzo.com/blog/2023/10/12/protecting-our-platform-from-spikes-in-usage-by-reducing-load-from-the-monzo"
+  },
+  {
+    "PubDate": "2023-09-12T00:00:00Z",
+    "Description": "This blog talks through how Monzo uses Data Science and Analytics Engineering to measure the value of paid marketing as Apple's SKAdNetwork changes the mobile advertising landscape, which helps to inform our wider strategies of sustainable growth",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "The SKAdNetwork Puzzle: Using Data to Solve for Effective Performance Marketing",
+    "Link": "https://monzo.com/blog/2023/09/12/the-skadnetwork-puzzle-using-data-to-solve-for-effective-performance/"
+  },
+  {
+    "PubDate": "2023-08-31T00:00:00Z",
+    "Description": "Mark has written about his experience and growth as a tech lead at Monzo over the last 18 months - from creeping doubts to using his mobile engineer's perspective to shape the role to his strengths",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Tech leading as a mobile engineer at Monzo",
+    "Link": "https://monzo.com/blog/2023/08/23/tech-leading-as-a-mobile-engineer-at-monzo"
+  },
+  {
     "PubDate": "2023-08-10T00:00:00Z",
     "Description": "This blog discusses our Staff Engineer, Jacob, and his experience starting at Monzo as an intern in Engineering, and how he has developed into a Staff Engineer role.",
     "Tags": [
@@ -660,6 +783,42 @@
     "Link": "https://monzo.com/blog/2022/12/13/monzo-magic-hackathon"
   },
   {
+    "PubDate": "2022-11-25T00:00:00Z",
+    "Description": "Sharing knowledge on how we implementing private networking between AWS and GCP",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Reducing our NAT Gateway cost with private networking between AWS and GCP",
+    "Link": "https://monzo.com/blog/2022/11/25/reducing-nat-gateway-cost-with-private-networking-between-aws-and-gcp"
+  },
+  {
+    "PubDate": "2022-11-18T00:00:00Z",
+    "Description": "We wanted to share more about why we launched a new 0-1 product to help people pay for purchases later and how a mixed-method research discovery led to the product that over hundreds of thousands of customers use and love today!",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How insights shaped building a 0-1 product: Monzo Flex",
+    "Link": "https://monzo.com/blog/2022/11/16/how-insights-shaped-building-a-0-1-product-monzo-flex"
+  },
+  {
+    "PubDate": "2022-11-10T00:00:00Z",
+    "Description": "If you're starting out in a new role in research ops, design ops or any other kind of team operations, this blog will take you through the ins and outs of creating a flexible how-to guide database for scale.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Taking a design system approach to research guidelines",
+    "Link": "https://monzo.com/blog/2022/11/10/design-system-approach-to-research-guidelines"
+  },
+  {
+    "PubDate": "2022-11-07T00:00:00Z",
+    "Description": "We introduced automated rollbacks to our platform using Argo Rollouts and made it the default deployment strategy for all our services. This helps us roll out changes safely and catch a wide class of problems related to deploying new code",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Argo Rollouts at scale: Bringing Automated Rollbacks to 2,100+ services at Monzo",
+    "Link": "https://monzo.com/blog/2022/11/02/argo-rollouts-at-scale"
+  },
+  {
     "PubDate": "2022-09-28T00:00:00Z",
     "Description": "Since 2018, we've used Dep to manage our monorepo dependencies, but when it was deprecated switching to Go Modules was a high risk change. This post explains how we reduced that risk by iteratively updating our dependencies for a seamless migration.",
     "Tags": [
@@ -695,6 +854,62 @@
     ],
     "Title": "Redefining our microservice development process",
     "Link": "https://monzo.com/blog/2022/06/24/redefining-our-microservice-development-process"
+  },
+  {
+    "PubDate": "2022-06-22T00:00:00Z",
+    "Description": "We go into our mobile release process and how we're able to sustain a steady stream of releases as the changes that go into each version increase over time",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Our mobile release process: An illustrated story",
+    "Link": "https://monzo.com/blog/2022/06/23/our-mobile-release-process-an-illustrated-story"
+  },
+  {
+    "PubDate": "2022-05-25T00:00:00Z",
+    "Description": "With over 2000 microservices and lots of Remote Procedure Calls (RPCs) that are constantly changing, we needed a new way to manage staff access. The Security Platform team explain how we now define RPC permissions directly in proto files.",
+    "Tags": [
+      "Technology",
+      "Security"
+    ],
+    "Title": "Humans who can RPC: securing staff access to 2000 microservices",
+    "Link": "https://monzo.com/blog/2022/05/26/humans-who-can-rpc-securing-staff-access-to-microservices"
+  },
+  {
+    "PubDate": "2022-05-17T00:00:00Z",
+    "Description": "Izak joined Monzo as a data scientist in February. In this post, he shares his journey to Monzo and his early experience in the data discipline, with our data stack, and in the team looking after our Customer Operations.",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "Joining Monzo as a Data Scientist",
+    "Link": "https://monzo.com/blog/2022/05/18/joining-monzo-as-a-data-scientist"
+  },
+  {
+    "PubDate": "2022-05-15T00:00:00Z",
+    "Description": "Our success relies on us rapidly shipping new features. To achieve this rapid release cadence, we've optimised our engineering culture, tooling, and architecture to go from idea to production as frictionless as possible, without sacrificing safety.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we deploy to production over 100 times a day",
+    "Link": "https://monzo.com/blog/2022/05/16/how-we-deploy-to-production-over-100-times-a-day"
+  },
+  {
+    "PubDate": "2022-05-05T00:00:00Z",
+    "Description": "Last year, I made the switch into engineering management full time. It's been an interesting journey with lots of lessons learned.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Becoming an Engineering Manager: 1 year in",
+    "Link": "https://monzo.com/blog/2022/05/06/becoming-an-engineering-manager-1-year-in"
+  },
+  {
+    "PubDate": "2022-04-20T00:00:00Z",
+    "Description": "Our Mobile Platform team recently faced the challenge of having to remove all synthetic view properties. This post explains how we built a tool to automate the task and the trade-offs we had to consider along the way.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How our Android engineers automated the removal of Kotlin synthetics",
+    "Link": "https://monzo.com/blog/2022/04/20/how-our-android-engineers-automated-the-removal-of-kotlin-synthetics"
   },
   {
     "PubDate": "2022-04-11T00:00:00Z",
@@ -772,6 +987,44 @@
     "Link": "https://monzo.com/blog/2022/02/08/processing-payments-safely-at-scale"
   },
   {
+    "PubDate": "2022-02-04T00:00:00Z",
+    "Description": "We make lots of decisions based on data from customer support. We need to make sure we can trust this data. In this post, Niamh explains how her team validated the data.",
+    "Tags": [
+      "Data",
+      "Technology"
+    ],
+    "Title": "How we validated our handling time data",
+    "Link": "https://monzo.com/blog/2022/02/04/how-we-validated-our-handling-time-data"
+  },
+  {
+    "PubDate": "2022-01-28T00:00:00Z",
+    "Description": "Your Monzo account is more secure and you have access to all our latest features when your app and phone are up to date.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Keep your phone and Monzo app up to date",
+    "Link": "https://monzo.com/blog/2022/01/28/keep-your-phone-and-monzo-app-up-to-date"
+  },
+  {
+    "PubDate": "2022-01-17T00:00:00Z",
+    "Description": "Bee Skerritt joined the Infrastructure squad as a backend engineer. In this post, he explains his journey to Monzo and his experience so far.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "My first 6 months at Monzo as a Backend Engineer",
+    "Link": "https://monzo.com/blog/2022/02/17/my-first-6-months-at-monzo-as-a-backend-engineer"
+  },
+  {
+    "PubDate": "2021-11-18T00:00:00Z",
+    "Description": "As a bank, we have private keys and other 'secrets' we need to protect, to keep our customers and ourselves safe. Our security controls work together to stop even the most determined and capable attackers.",
+    "Tags": [
+      "Technology",
+      "Security"
+    ],
+    "Title": "How we protect our most sensitive secrets from the most determined attackers",
+    "Link": "https://monzo.com/blog/2021/11/18/protecting-our-most-sensitive-secrets"
+  },
+  {
     "PubDate": "2021-10-13T00:00:00Z",
     "Description": "An overview of the data stack we use at Monzo, some of the challenges we face, and what we want to change.",
     "Tags": [
@@ -799,6 +1052,15 @@
     ],
     "Title": "How we've started to measure 'software excellence' ",
     "Link": "https://monzo.com/blog/2021/09/15/how-we-measure-software-excellence"
+  },
+  {
+    "PubDate": "2021-04-22T00:00:00Z",
+    "Description": "We introduced the first progression framework for engineers about three years ago. But as the engineering organisation has changed, we found it was hurting, not helping career conversations at Monzo. This is what we did to fix it.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Lessons from implementing engineering progression frameworks at scale",
+    "Link": "https://monzo.com/blog/lessons-from-implementing-progression-frameworks-at-scale"
   },
   {
     "PubDate": "2021-03-05T00:00:00Z",
@@ -835,6 +1097,15 @@
     ],
     "Title": "How we've evolved on-call at Monzo",
     "Link": "https://monzo.com/blog/how-weve-evolved-on-call-at-monzo"
+  },
+  {
+    "PubDate": "2020-04-05T00:00:00Z",
+    "Description": "We recently finished a major networking project which let us control internal traffic in our platform. And we've been thinking about how we can add similar security to network traffic leaving our platform.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Controlling outbound traffic from Kubernetes",
+    "Link": "https://monzo.com/blog/controlling-outbound-traffic-from-kubernetes"
   },
   {
     "PubDate": "2019-12-17T00:00:00Z",
@@ -936,6 +1207,33 @@
     "Link": "https://monzo.com/blog/2019/05/28/fixing-notifications-on-android"
   },
   {
+    "PubDate": "2019-04-03T00:00:00Z",
+    "Description": "We moved our remote procedure call (RPC) service mesh from Linkerd to Envoy to make Monzo faster.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "We deployed Envoy Proxy to make Monzo faster",
+    "Link": "https://monzo.com/blog/2019/04/03/deploying-envoy-proxy"
+  },
+  {
+    "PubDate": "2019-03-19T00:00:00Z",
+    "Description": "OpenVPN is great, but there were some things we wanted to change.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we improved our staff VPN",
+    "Link": "https://monzo.com/blog/2019/03/19/improving-our-staff-VPN"
+  },
+  {
+    "PubDate": "2019-02-11T00:00:00Z",
+    "Description": "We've built bespoke software from scratch, that helps us manage chats in the app. Here's how we implemented it on Android.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we built Monzo Chat on Android",
+    "Link": "https://monzo.com/blog/2019/02/11/building-monzo-chat-on-android/"
+  },
+  {
     "PubDate": "2019-01-16T00:00:00Z",
     "Description": "We prepared our systems for crowdfunding by shedding load, and built tools to help us monitor on the day.",
     "Tags": [
@@ -963,6 +1261,15 @@
     "Link": "https://monzo.com/blog/2019/01/14/crowdfunding-technology-backend-architecture"
   },
   {
+    "PubDate": "2018-12-04T00:00:00Z",
+    "Description": "We held an internal hackathon to improve some of the oldest code in the bank! Here's why that's good for our engineers and our customers.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "The Refactathon: Cleaning up old code",
+    "Link": "https://monzo.com/blog/2018/11/29/refactoring-old-code"
+  },
+  {
     "PubDate": "2018-09-20T00:00:00Z",
     "Description": "A team of engineers are available 24/7/365 to respond when things go wrong. For other companies thinking about how to approach incidents, here's how we do on-call at Monzo.",
     "Tags": [
@@ -972,6 +1279,15 @@
     "Link": "https://monzo.com/blog/2018/09/20/on-call"
   },
   {
+    "PubDate": "2018-07-27T00:00:00Z",
+    "Description": "We use tools to monitor all our systems to make sure everything's working as it should. Platform team lead Chris shares a technical insight into the way we monitor Monzo.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How we monitor Monzo",
+    "Link": "https://monzo.com/blog/2018/07/27/how-we-monitor-monzo"
+  },
+  {
     "PubDate": "2018-04-05T00:00:00Z",
     "Description": "Backend Engineer James Routley explains the technical work we do to help you send payments to your contacts on Monzo.",
     "Tags": [
@@ -979,6 +1295,15 @@
     ],
     "Title": "A technical look at how Monzo-to-Monzo payments work",
     "Link": "https://monzo.com/blog/2018/04/05/how-monzo-to-monzo-payments-work"
+  },
+  {
+    "PubDate": "2018-03-02T00:00:00Z",
+    "Description": "Product Manager Jami explains how we turn a sneak peek on the forum into something you can hold in your hands.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "How We Build the Monzo App",
+    "Link": "https://monzo.com/blog/2018/03/02/app-development"
   },
   {
     "PubDate": "2017-11-29T00:00:00Z",
@@ -999,6 +1324,25 @@
     "Link": "https://monzo.com/blog/2017/07/07/working-with-backend-services-on-ios"
   },
   {
+    "PubDate": "2017-05-05T00:00:00Z",
+    "Description": "We break down the common causes of declined card payments.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Terminal decline: Why some payments fail",
+    "Link": "https://monzo.com/blog/2017/05/05/why-payments-are-declined"
+  },
+  {
+    "PubDate": "2017-05-03T00:00:00Z",
+    "Description": "Monzo's Head of Data and Analytics walks through our recent advances in using machine learning to make predictions based on existing data.",
+    "Tags": [
+      "Technology",
+      "Data"
+    ],
+    "Title": "Practical Machine Learning With Event Streaming",
+    "Link": "https://monzo.com/blog/2017/05/03/practical-machine-learning-for-startups"
+  },
+  {
     "PubDate": "2017-02-17T00:00:00Z",
     "Description": "Click to read more",
     "Tags": [
@@ -1006,6 +1350,33 @@
     ],
     "Title": "4 useful services your bank should not be charging you for",
     "Link": "https://monzo.com/blog/2017/02/17/four-useful-services-your-bank-should-not-be-charging-for"
+  },
+  {
+    "PubDate": "2017-02-13T00:00:00Z",
+    "Description": "Click to read more",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "5 Features Your Mobile Bank Account Should Have By Now",
+    "Link": "https://monzo.com/blog/2017/02/13/5-features-your-mobile-bank-account-should-have-by-now"
+  },
+  {
+    "PubDate": "2017-02-03T00:00:00Z",
+    "Description": "How we have prevented £400,000 of fraud over the last 6 months",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Fighting Fraud with Machine Learning",
+    "Link": "https://monzo.com/blog/2017/02/03/fighting-fraud-with-machine-learning"
+  },
+  {
+    "PubDate": "2017-01-27T00:00:00Z",
+    "Description": "How we're designing Monzo to be a powerful and unique financial service for our most vulnerable customers.",
+    "Tags": [
+      "Technology"
+    ],
+    "Title": "Designing a product with mental health issues in mind",
+    "Link": "https://monzo.com/blog/2017/01/27/designing-product-mental-health-mind"
   },
   {
     "PubDate": "2016-11-29T00:00:00Z",
